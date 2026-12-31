@@ -1,0 +1,13 @@
+*<!DOCTYPE html> it declares that the document uses HTML5
+
+*<html>it is the root of the HTML document
+
+*lang="en" specifies that the webpage language is English
+
+*<head> contains webpage information
+
+*<title> defines the title displayed in the browser tab
+
+*<body> contains the visible webpage content
+
+*</html> marks the end of the HTML document
